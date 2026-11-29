@@ -302,34 +302,6 @@
             "expiry_date": "2026-11-29"
         },
         {
-            "key": "1DE63E07D9AB5F41502FD44D29A4107FD4632CEF81637E0CD87AF8200BF13F94",
-            "name": "roky",
-            "plan": "1 Month",
-            "approved_date": "2026-10-28",
-            "expiry_date": "2026-11-28"
-        },
-        {
-            "key": "B612253FF029C74A4071400C603468F6DF842EC958D4B1DCD2752CD91BFD3C28",
-            "name": "ik",
-            "plan": "1 Month",
-            "approved_date": "2026-10-28",
-            "expiry_date": "2026-11-28"
-        },
-        {
-            "key": "63A3FB3BCAD04BE85E248BCECECE956478D4FB5A48701D969CB51AD61515C2A3",
-            "name": "nayan",
-            "plan": "1 Month",
-            "approved_date": "2026-10-28",
-            "expiry_date": "2026-11-28"
-        },
-        {
-            "key": "DDC2580E3EDA517B6454B48518CA59953AAF62037FD39C5EFA5BC22B45F93354",
-            "name": "mehedi",
-            "plan": "1 Month",
-            "approved_date": "2026-10-28",
-            "expiry_date": "2026-11-28"
-        },
-        {
             "key": "E30ED570EE7A9E3DDF995454ECE205F5C0CDE28B48A5B218A8BAE11C9E19404D",
             "name": "Erfanuir Rahman Shakib",
             "plan": "1 Month",
@@ -497,6 +469,7 @@
         "2026-11-24": 4,
         "2026-11-25": 9,
         "2026-11-26": 1,
-        "2026-11-27": 5
+        "2026-11-27": 5,
+        "2026-11-28": 4
     }
 }

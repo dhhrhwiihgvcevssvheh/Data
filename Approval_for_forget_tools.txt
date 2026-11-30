@@ -447,6 +447,13 @@
             "plan": "Custom (1 Days)",
             "approved_date": "2026-11-30",
             "expiry_date": "2026-12-01"
+        },
+        {
+            "key": "861D6E9610B3975EB9861183AC97E814A977655338EB7C1A629E241514B7F70F",
+            "name": "heron",
+            "plan": "Lifetime",
+            "approved_date": "2026-11-30",
+            "expiry_date": "Lifetime"
         }
     ],
     "expired_history": {

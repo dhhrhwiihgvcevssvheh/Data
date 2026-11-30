@@ -155,13 +155,6 @@
             "expiry_date": "Lifetime"
         },
         {
-            "key": "102641026441933111TCOIRF1SMPPu0_a264",
-            "name": "tarek",
-            "plan": "1 Month",
-            "approved_date": "2026-10-29",
-            "expiry_date": "2026-11-29"
-        },
-        {
             "key": "103131031365648003NUJEUT1SMPPu0_a313",
             "name": "jakaria",
             "plan": "1 Month",
@@ -181,13 +174,6 @@
             "plan": "1 Month",
             "approved_date": "2026-11-07",
             "expiry_date": "2026-12-07"
-        },
-        {
-            "key": "10346103468124307LUJEUT1SMPPu0_a346",
-            "name": "Trial User",
-            "plan": "Trial (3 Days)",
-            "approved_date": "2026-11-26",
-            "expiry_date": "2026-11-29"
         },
         {
             "key": "13F77EB0DA174630EE77929D898CC151F49499685307E9694E67D304C62DCC97",
@@ -295,13 +281,6 @@
             "expiry_date": "2026-12-01"
         },
         {
-            "key": "C7B85A2FF638DC010479D2D761A10F4FFD23EBCAACB0134CDD020268DBCE1587",
-            "name": "sadib",
-            "plan": "1 Month",
-            "approved_date": "2026-10-29",
-            "expiry_date": "2026-11-29"
-        },
-        {
             "key": "E30ED570EE7A9E3DDF995454ECE205F5C0CDE28B48A5B218A8BAE11C9E19404D",
             "name": "Erfanuir Rahman Shakib",
             "plan": "1 Month",
@@ -372,13 +351,6 @@
             "expiry_date": "Lifetime"
         },
         {
-            "key": "B58AF238018F501FA21F17AFD690C08BAA534AA2822F0DFE3C56D2BD5848FE9F",
-            "name": "@sadibsheikh",
-            "plan": "Custom (9 Days)",
-            "approved_date": "2026-11-20",
-            "expiry_date": "2026-11-29"
-        },
-        {
             "key": "C3C5BCEB967CC59FCC4A53DA79468543091986672F36A9599803982F1D66CA16",
             "name": "ARIF",
             "plan": "1 Month",
@@ -442,20 +414,6 @@
             "expiry_date": "2026-12-25"
         },
         {
-            "key": "8BF1560F7B73D1E8AC543FBD670838DC61D1A87C4F2735ED577A945ECC283DE0",
-            "name": "Mehedi",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-11-28",
-            "expiry_date": "2026-11-29"
-        },
-        {
-            "key": "5B70BFF985E7733EA1EDCF860924F071AE1B301184D8ECAAFFDF8CDA5044531D",
-            "name": "Rakib",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-11-28",
-            "expiry_date": "2026-11-29"
-        },
-        {
             "key": "139887900765613A10EA7D618B7BC4D459E2028AE2DF8537C222AAC7DAFADEF5",
             "name": "Mithun",
             "plan": "Custom (10 Days)",
@@ -477,6 +435,7 @@
         "2026-11-25": 9,
         "2026-11-26": 1,
         "2026-11-27": 5,
-        "2026-11-28": 4
+        "2026-11-28": 4,
+        "2026-11-29": 6
     }
 }

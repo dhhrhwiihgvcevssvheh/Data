@@ -475,6 +475,13 @@
             "plan": "Trial (3 Days)",
             "approved_date": "2026-12-01",
             "expiry_date": "2026-12-04"
+        },
+        {
+            "key": "109961099641812132LUJEUT1SMPPu0_a996",
+            "name": "Sahin vai",
+            "plan": "Lifetime",
+            "approved_date": "2026-12-01",
+            "expiry_date": "Lifetime"
         }
     ],
     "expired_history": {

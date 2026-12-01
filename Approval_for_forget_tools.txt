@@ -456,13 +456,6 @@
             "expiry_date": "Lifetime"
         },
         {
-            "key": "1055210552U0382617LUJNOM1SMPPu0_a552",
-            "name": "Heron mobile",
-            "plan": "Lifetime",
-            "approved_date": "2026-12-01",
-            "expiry_date": "Lifetime"
-        },
-        {
             "key": "102641026441933111TCOIRF1SMPPu0_a264",
             "name": "Tarek",
             "plan": "1 Month",

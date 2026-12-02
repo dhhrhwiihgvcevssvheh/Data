@@ -650,6 +650,13 @@
             "plan": "Trial (3 Days)",
             "approved_date": "2026-12-02",
             "expiry_date": "2026-12-05"
+        },
+        {
+            "key": "104741047490411102BEFNOM1SMPPu0_a474",
+            "name": "Professor",
+            "plan": "Trial (3 Days)",
+            "approved_date": "2026-12-02",
+            "expiry_date": "2026-12-05"
         }
     ],
     "expired_history": {

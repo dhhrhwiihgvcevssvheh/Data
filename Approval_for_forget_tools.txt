@@ -692,6 +692,13 @@
             "plan": "Trial (3 Days)",
             "approved_date": "2026-12-02",
             "expiry_date": "2026-12-05"
+        },
+        {
+            "key": "102571025725319071PESDEW1SMPPu0_a257",
+            "name": "Zero",
+            "plan": "Trial (3 Days)",
+            "approved_date": "2026-12-02",
+            "expiry_date": "2026-12-05"
         }
     ],
     "expired_history": {

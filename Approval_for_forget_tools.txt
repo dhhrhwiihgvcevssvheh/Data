@@ -155,20 +155,6 @@
             "expiry_date": "Lifetime"
         },
         {
-            "key": "103131031365648003NUJEUT1SMPPu0_a313",
-            "name": "jakaria",
-            "plan": "1 Month",
-            "approved_date": "2026-11-01",
-            "expiry_date": "2026-12-01"
-        },
-        {
-            "key": "102651026523318122LUJDEW1SMPPu0_a265",
-            "name": "sifatdep",
-            "plan": "1 Month",
-            "approved_date": "2026-11-01",
-            "expiry_date": "2026-12-01"
-        },
-        {
             "key": "102851028591428171PESDEW1SMPPu0_a285",
             "name": "naruto",
             "plan": "1 Month",
@@ -258,27 +244,6 @@
             "plan": "1 Month",
             "approved_date": "2026-11-02",
             "expiry_date": "2026-12-02"
-        },
-        {
-            "key": "7D5984744DDD164B24746A62902C5D2F81C52F4593E7ADC5769DA2073B396CCC",
-            "name": "mehedi",
-            "plan": "1 Month",
-            "approved_date": "2026-11-01",
-            "expiry_date": "2026-12-01"
-        },
-        {
-            "key": "4857A884ABEB2F002857C5A2D4AB967288D79A0C1B26ABDD444AC56766EBDBD7",
-            "name": "bandhon",
-            "plan": "1 Month",
-            "approved_date": "2026-11-01",
-            "expiry_date": "2026-12-01"
-        },
-        {
-            "key": "8AC9A26CA136E499DA7FDCB4018DF4170FB66CD3B6F36DF5A242F9011633FA3C",
-            "name": "mehedi",
-            "plan": "1 Month",
-            "approved_date": "2026-11-01",
-            "expiry_date": "2026-12-01"
         },
         {
             "key": "E30ED570EE7A9E3DDF995454ECE205F5C0CDE28B48A5B218A8BAE11C9E19404D",
@@ -442,13 +407,6 @@
             "expiry_date": "2026-12-30"
         },
         {
-            "key": "FD64295C475612A96DA35E92108B198DF8996C9FA76AED380E16D9223797AB61",
-            "name": "Rokon",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-11-30",
-            "expiry_date": "2026-12-01"
-        },
-        {
             "key": "861D6E9610B3975EB9861183AC97E814A977655338EB7C1A629E241514B7F70F",
             "name": "heron",
             "plan": "Lifetime",
@@ -475,6 +433,13 @@
             "plan": "Lifetime",
             "approved_date": "2026-12-01",
             "expiry_date": "Lifetime"
+        },
+        {
+            "key": "1055210552U0382617LUJNOM1SMPPu0_a552",
+            "name": "Heron phone",
+            "plan": "Lifetime",
+            "approved_date": "2026-12-02",
+            "expiry_date": "Lifetime"
         }
     ],
     "expired_history": {
@@ -492,6 +457,7 @@
         "2026-11-26": 1,
         "2026-11-27": 5,
         "2026-11-28": 4,
-        "2026-11-29": 6
+        "2026-11-29": 6,
+        "2026-12-01": 6
     }
 }

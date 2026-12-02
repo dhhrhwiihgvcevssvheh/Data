@@ -986,13 +986,6 @@
             "plan": "Trial (3 Days)",
             "approved_date": "2026-12-02",
             "expiry_date": "2026-12-05"
-        },
-        {
-            "key": "103121031242932192RPAEUT1SMPPu0_a312",
-            "name": "Forhad",
-            "plan": "1 Month",
-            "approved_date": "2026-12-02",
-            "expiry_date": "2027-01-01"
         }
     ],
     "expired_history": {

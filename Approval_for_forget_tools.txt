@@ -678,6 +678,13 @@
             "plan": "Trial (3 Days)",
             "approved_date": "2026-12-02",
             "expiry_date": "2026-12-05"
+        },
+        {
+            "key": "102761027614643262GUANOM1SMPPu0_a276",
+            "name": "Arafat",
+            "plan": "Trial (3 Days)",
+            "approved_date": "2026-12-02",
+            "expiry_date": "2026-12-05"
         }
     ],
     "expired_history": {

@@ -510,6 +510,13 @@
             "plan": "Trial (3 Days)",
             "approved_date": "2026-12-02",
             "expiry_date": "2026-12-05"
+        },
+        {
+            "key": "103271032714931051RPADEW1SMPPu0_a327",
+            "name": "Kawser",
+            "plan": "1 Month",
+            "approved_date": "2026-12-02",
+            "expiry_date": "2027-01-01"
         }
     ],
     "expired_history": {

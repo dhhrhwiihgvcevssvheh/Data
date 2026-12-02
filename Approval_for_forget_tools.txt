@@ -552,6 +552,13 @@
             "plan": "Trial (3 Days)",
             "approved_date": "2026-12-02",
             "expiry_date": "2026-12-05"
+        },
+        {
+            "key": "100311003121656092TCODEW1SMPPu0_a31",
+            "name": "Kakasi",
+            "plan": "Trial (3 Days)",
+            "approved_date": "2026-12-02",
+            "expiry_date": "2026-12-05"
         }
     ],
     "expired_history": {

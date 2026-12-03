@@ -1331,13 +1331,6 @@
             "expiry_date": "2026-12-05"
         },
         {
-            "key": "103011030155608102RPANOM1SMPPu0_a301",
-            "name": "Rabby",
-            "plan": "1 Month",
-            "approved_date": "2026-12-03",
-            "expiry_date": "2027-01-02"
-        },
-        {
             "key": "103021030255608102RPANOM1SMPPu0_a302",
             "name": "Rabby",
             "plan": "Custom (1 Days)",

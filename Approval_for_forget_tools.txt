@@ -225,27 +225,6 @@
             "expiry_date": "2026-12-05"
         },
         {
-            "key": "BD0A4FEF365574462EE0C13BFB231EE6FC8170F162AEBD15DEA768280ABB9E5C",
-            "name": "maruf noob",
-            "plan": "1 Month",
-            "approved_date": "2026-11-02",
-            "expiry_date": "2026-12-02"
-        },
-        {
-            "key": "6D65F16866B63F0D31CC5B027F3992EF9369D92B8E7C09207FD4562C486A1137",
-            "name": "maruf noob",
-            "plan": "1 Month",
-            "approved_date": "2026-11-02",
-            "expiry_date": "2026-12-02"
-        },
-        {
-            "key": "A38333C4860CCDBD7495C251FF967E9CCF863A5C5D55C4057ACC6403381CE8D9",
-            "name": "maruf noob",
-            "plan": "1 Month",
-            "approved_date": "2026-11-02",
-            "expiry_date": "2026-12-02"
-        },
-        {
             "key": "E30ED570EE7A9E3DDF995454ECE205F5C0CDE28B48A5B218A8BAE11C9E19404D",
             "name": "Erfanuir Rahman Shakib",
             "plan": "1 Month",
@@ -1228,6 +1207,7 @@
         "2026-11-27": 5,
         "2026-11-28": 4,
         "2026-11-29": 6,
-        "2026-12-01": 6
+        "2026-12-01": 6,
+        "2026-12-02": 3
     }
 }

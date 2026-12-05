@@ -414,13 +414,6 @@
             "expiry_date": "Lifetime"
         },
         {
-            "key": "103861038625319071PESDEW1SMPPu0_a386",
-            "name": "sakib",
-            "plan": "Trial (3 Days)",
-            "approved_date": "2026-12-02",
-            "expiry_date": "2026-12-05"
-        },
-        {
             "key": "1055510555U0382617LUJNOM1SMPPu0_a555",
             "name": "heron",
             "plan": "Lifetime",

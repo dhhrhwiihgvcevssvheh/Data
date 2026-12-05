@@ -400,13 +400,6 @@
             "expiry_date": "2026-12-31"
         },
         {
-            "key": "1010323101032332421271RPAIRF1SMPPu10_a323",
-            "name": "fahim",
-            "plan": "Trial (3 Days)",
-            "approved_date": "2026-12-01",
-            "expiry_date": "2026-12-04"
-        },
-        {
             "key": "109961099641812132LUJEUT1SMPPu0_a996",
             "name": "Sahin vai",
             "plan": "Lifetime",
@@ -1163,34 +1156,6 @@
             "expiry_date": "2026-12-05"
         },
         {
-            "key": "102491024915922281BEFEUT1SMPPu0_a249",
-            "name": "Nayim",
-            "plan": "Custom (2 Days)",
-            "approved_date": "2026-12-02",
-            "expiry_date": "2026-12-04"
-        },
-        {
-            "key": "102831028350127142VONUHT1SMPPu0_a283",
-            "name": "Rifat",
-            "plan": "Custom (2 Days)",
-            "approved_date": "2026-12-02",
-            "expiry_date": "2026-12-04"
-        },
-        {
-            "key": "102851028550127142VONUHT1SMPPu0_a285",
-            "name": "Rifat",
-            "plan": "Custom (2 Days)",
-            "approved_date": "2026-12-02",
-            "expiry_date": "2026-12-04"
-        },
-        {
-            "key": "103481034810803102RPANOM1SMPPu0_a348",
-            "name": "Sayed",
-            "plan": "Custom (2 Days)",
-            "approved_date": "2026-12-02",
-            "expiry_date": "2026-12-04"
-        },
-        {
             "key": "102451024540431181GUAEUT1SMPPu0_a245",
             "name": "Panther",
             "plan": "Custom (2 Days)",
@@ -1331,48 +1296,6 @@
             "expiry_date": "2026-12-05"
         },
         {
-            "key": "103021030255608102RPANOM1SMPPu0_a302",
-            "name": "Rabby",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-03",
-            "expiry_date": "2026-12-04"
-        },
-        {
-            "key": "103011030155608102RPANOM1SMPPu0_a301",
-            "name": "Rabby",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-03",
-            "expiry_date": "2026-12-04"
-        },
-        {
-            "key": "102841028455351131VONIRF1SMPPu0_a284",
-            "name": "Alif",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-03",
-            "expiry_date": "2026-12-04"
-        },
-        {
-            "key": "100561005694833101NUJDEW1SMPPu0_a56",
-            "name": "Shojib",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-03",
-            "expiry_date": "2026-12-04"
-        },
-        {
-            "key": "102701027014931051RPADEW1SMPPu0_a270",
-            "name": "Cyber",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-03",
-            "expiry_date": "2026-12-04"
-        },
-        {
-            "key": "102711027114931051RPADEW1SMPPu0_a271",
-            "name": "Cyber",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-03",
-            "expiry_date": "2026-12-04"
-        },
-        {
             "key": "101671016721656092TCODEW1SMPPu0_a167",
             "name": "Try",
             "plan": "Custom (2 Days)",
@@ -1481,6 +1404,7 @@
         "2026-11-28": 4,
         "2026-11-29": 6,
         "2026-12-01": 6,
-        "2026-12-02": 3
+        "2026-12-02": 3,
+        "2026-12-04": 11
     }
 }

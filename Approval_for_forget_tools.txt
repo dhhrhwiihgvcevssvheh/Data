@@ -1429,13 +1429,6 @@
             "expiry_date": "2026-12-12"
         },
         {
-            "key": "100671006719PESDEWCIMANYD2SMPPu0_a67",
-            "name": "Support",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-05",
-            "expiry_date": "2026-12-06"
-        },
-        {
             "key": "103281032863128003NUJEUT1SMPPu0_a328",
             "name": "Nayan",
             "plan": "Custom (1 Days)",

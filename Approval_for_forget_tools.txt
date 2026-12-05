@@ -1352,13 +1352,6 @@
             "expiry_date": "2026-12-05"
         },
         {
-            "key": "102911029140332231TCOEUT1SMPPu0_a291",
-            "name": "Shanto",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-04",
-            "expiry_date": "2026-12-05"
-        },
-        {
             "key": "A38333C4860CCDBD7495C251FF967E9CCF863A5C5D55C4057ACC6403381CE8D9",
             "name": "Shezan",
             "plan": "Custom (7 Days)",

@@ -1280,6 +1280,13 @@
             "plan": "Custom (7 Days)",
             "approved_date": "2026-12-05",
             "expiry_date": "2026-12-12"
+        },
+        {
+            "key": "11CD1BEE3C1DFD60E63E0C44DB74A6760D925D1B00E64D878078778971544576",
+            "name": "Antu",
+            "plan": "Trial (3 Days)",
+            "approved_date": "2026-12-05",
+            "expiry_date": "2026-12-08"
         }
     ],
     "expired_history": {

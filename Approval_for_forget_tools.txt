@@ -1429,13 +1429,6 @@
             "expiry_date": "2026-12-12"
         },
         {
-            "key": "105001050054947013TCOTAS1SMPPu0_a500",
-            "name": "Masud",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-05",
-            "expiry_date": "2026-12-06"
-        },
-        {
             "key": "105011050154947013TCOTAS1SMPPu0_a501",
             "name": "Masud",
             "plan": "Custom (1 Days)",

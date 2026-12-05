@@ -1434,6 +1434,13 @@
             "plan": "Custom (7 Days)",
             "approved_date": "2026-12-05",
             "expiry_date": "2026-12-12"
+        },
+        {
+            "key": "BD0A4FEF365574462EE0C13BFB231EE6FC8170F162AEBD15DEA768280ABB9E5C",
+            "name": "Shezan",
+            "plan": "Custom (7 Days)",
+            "approved_date": "2026-12-05",
+            "expiry_date": "2026-12-12"
         }
     ],
     "expired_history": {

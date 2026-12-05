@@ -1427,13 +1427,6 @@
             "plan": "Custom (7 Days)",
             "approved_date": "2026-12-05",
             "expiry_date": "2026-12-12"
-        },
-        {
-            "key": "105011050154947013TCOTAS1SMPPu0_a501",
-            "name": "Masud",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-05",
-            "expiry_date": "2026-12-06"
         }
     ],
     "expired_history": {

@@ -1380,13 +1380,6 @@
             "expiry_date": "2026-12-06"
         },
         {
-            "key": "107701077014007091TCONOM1SMPPu0_a770",
-            "name": "Zerox",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-05",
-            "expiry_date": "2026-12-06"
-        },
-        {
             "key": "A38333C4860CCDBD7495C251FF967E9CCF863A5C5D55C4057ACC6403381CE8D9",
             "name": "Shezan",
             "plan": "Custom (7 Days)",

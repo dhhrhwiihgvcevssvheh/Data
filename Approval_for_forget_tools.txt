@@ -372,7 +372,7 @@
             "expiry_date": "2026-12-30"
         },
         {
-            "key": "314519D52508FD6C9F5C45FDC52B0351E6D51D1C8959A0208BAF07B36F65D283",
+            "key": "8BF1560F7B73D1E8AC543FBD670838DC61D1A87C4F2735ED577A945ECC283DE0",
             "name": "Juel",
             "plan": "1 Month",
             "approved_date": "2026-11-30",

@@ -489,6 +489,13 @@
             "plan": "Custom (1 Days)",
             "approved_date": "2026-12-06",
             "expiry_date": "2026-12-07"
+        },
+        {
+            "key": "63C81A69F0B6ADA04E941397ACD1FE520F290164F5D32E77649C0B16E9FE4BF4",
+            "name": "Ariyan",
+            "plan": "Custom (15 Days)",
+            "approved_date": "2026-12-07",
+            "expiry_date": "2026-12-22"
         }
     ],
     "expired_history": {

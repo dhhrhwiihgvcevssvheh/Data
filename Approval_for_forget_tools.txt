@@ -475,6 +475,13 @@
             "plan": "Custom (1 Days)",
             "approved_date": "2026-12-08",
             "expiry_date": "2026-12-09"
+        },
+        {
+            "key": "7CA3B8922A90C30B59F661A421A3F2ACDFE2E2668E8351365469AF8B358982DF",
+            "name": "Ishan",
+            "plan": "1 Month",
+            "approved_date": "2026-12-08",
+            "expiry_date": "2027-01-07"
         }
     ],
     "expired_history": {

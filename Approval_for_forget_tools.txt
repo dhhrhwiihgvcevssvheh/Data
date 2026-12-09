@@ -475,6 +475,13 @@
             "plan": "1 Month",
             "approved_date": "2026-12-08",
             "expiry_date": "2027-01-07"
+        },
+        {
+            "key": "13632CB0CCFD54E9FB3E0A5DED3E5770F44D07E3A01B966E413CA767614EC86E",
+            "name": "heron",
+            "plan": "Lifetime",
+            "approved_date": "2026-12-09",
+            "expiry_date": "Lifetime"
         }
     ],
     "expired_history": {

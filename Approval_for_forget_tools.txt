@@ -190,13 +190,6 @@
             "expiry_date": "2026-12-09"
         },
         {
-            "key": "EEA6DF82807D17E3BB7E70E10E773A5948D11B39781A33B50F7C2FFFE8905BF9",
-            "name": "shakil",
-            "plan": "1 Month",
-            "approved_date": "2026-11-08",
-            "expiry_date": "2026-12-08"
-        },
-        {
             "key": "E30ED570EE7A9E3DDF995454ECE205F5C0CDE28B48A5B218A8BAE11C9E19404D",
             "name": "Erfanuir Rahman Shakib",
             "plan": "1 Month",
@@ -421,20 +414,6 @@
             "expiry_date": "2026-12-12"
         },
         {
-            "key": "11CD1BEE3C1DFD60E63E0C44DB74A6760D925D1B00E64D878078778971544576",
-            "name": "Antu",
-            "plan": "Trial (3 Days)",
-            "approved_date": "2026-12-05",
-            "expiry_date": "2026-12-08"
-        },
-        {
-            "key": "5B684E4A4737A3661D6DB353925BC2002CA66DFC37A5D17EEF774D06FFDFE9C6",
-            "name": "Niloy",
-            "plan": "Trial (3 Days)",
-            "approved_date": "2026-12-05",
-            "expiry_date": "2026-12-08"
-        },
-        {
             "key": "4515FF8468B13DA39731ADF793951BB76FE1685DCE6D9CCDD3F4BD6ED0021E4A",
             "name": "Mehedi",
             "plan": "Trial (3 Days)",
@@ -447,13 +426,6 @@
             "plan": "Custom (15 Days)",
             "approved_date": "2026-12-07",
             "expiry_date": "2026-12-22"
-        },
-        {
-            "key": "1075710757C2232009PESUHT1SMPPu0_a757",
-            "name": "Munna",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-07",
-            "expiry_date": "2026-12-08"
         },
         {
             "key": "D12848CF03210028AA583347A1F69730E0B5486250096114B6A8EFFE90554A5F",
@@ -525,6 +497,7 @@
         "2026-12-02": 3,
         "2026-12-04": 11,
         "2026-12-05": 118,
-        "2026-12-07": 6
+        "2026-12-07": 6,
+        "2026-12-08": 4
     }
 }

@@ -176,13 +176,6 @@
             "expiry_date": "2026-12-11"
         },
         {
-            "key": "3DD137EA1B4CE0D9EFA150A91B5C4457CC5C3FA3B93A306EB877CE147B87F63F",
-            "name": "robiyul",
-            "plan": "1 Month",
-            "approved_date": "2026-11-10",
-            "expiry_date": "2026-12-10"
-        },
-        {
             "key": "E30ED570EE7A9E3DDF995454ECE205F5C0CDE28B48A5B218A8BAE11C9E19404D",
             "name": "Erfanuir Rahman Shakib",
             "plan": "1 Month",
@@ -449,20 +442,6 @@
             "expiry_date": "Lifetime"
         },
         {
-            "key": "B521602E31B8E4BCD9D10BAFFC141FAACBD5DF057109692E655F41114A67E728",
-            "name": "Mayyen",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-09",
-            "expiry_date": "2026-12-10"
-        },
-        {
-            "key": "68F17CE74FA63E6AE7D137757D58DE3DE2F938E39A566F381A54509D7F86D38E",
-            "name": "Amirul",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-09",
-            "expiry_date": "2026-12-10"
-        },
-        {
             "key": "1021210212C5565911PESEUT1SMPPu0_a212",
             "name": "Xerox",
             "plan": "Custom (1 Days)",
@@ -520,6 +499,7 @@
         "2026-12-05": 118,
         "2026-12-07": 6,
         "2026-12-08": 4,
-        "2026-12-09": 5
+        "2026-12-09": 5,
+        "2026-12-10": 3
     }
 }

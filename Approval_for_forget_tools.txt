@@ -449,13 +449,6 @@
             "expiry_date": "2026-12-11"
         },
         {
-            "key": "1020410204C5565911PESEUT1SMPPu0_a204",
-            "name": "Xerox",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-10",
-            "expiry_date": "2026-12-11"
-        },
-        {
             "key": "B2932B24CE8E42BAB7B38D79D6088310F0181F12DE4FC8A4E26D53977528EE8E",
             "name": "RANA",
             "plan": "1 Month",

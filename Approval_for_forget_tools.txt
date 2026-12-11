@@ -414,13 +414,6 @@
             "expiry_date": "2027-01-07"
         },
         {
-            "key": "925ED4ED1634D9849F74B7F021FC9D84D7DF6AECC76D73FDD62907267C50C625",
-            "name": "Rasel",
-            "plan": "Trial (3 Days)",
-            "approved_date": "2026-12-08",
-            "expiry_date": "2026-12-11"
-        },
-        {
             "key": "101271012781137122LUJEUT1SMPPu0_a127",
             "name": "Imran",
             "plan": "1 Month",

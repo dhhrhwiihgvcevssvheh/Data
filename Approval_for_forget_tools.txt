@@ -440,6 +440,13 @@
             "plan": "Custom (20 Days)",
             "approved_date": "2026-12-10",
             "expiry_date": "2026-12-30"
+        },
+        {
+            "key": "630AFC84516C4788F4C8185A5CDFA14915A339333E190D4010D805F9316DAC4A",
+            "name": "Foysal",
+            "plan": "Trial (3 Days)",
+            "approved_date": "2026-12-12",
+            "expiry_date": "2026-12-15"
         }
     ],
     "expired_history": {

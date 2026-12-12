@@ -421,13 +421,6 @@
             "expiry_date": "Lifetime"
         },
         {
-            "key": "B2932B24CE8E42BAB7B38D79D6088310F0181F12DE4FC8A4E26D53977528EE8E",
-            "name": "RANA",
-            "plan": "1 Month",
-            "approved_date": "2026-12-10",
-            "expiry_date": "2027-01-09"
-        },
-        {
             "key": "CC2563E6C9DE76866F2CB0520FE0D1DE46E3F162A41939103C54CABC6DD68E17",
             "name": "\ud835\uddd4\ud835\uddf8\ud835\uddee\ud835\ude68\ud835\uddf5 Khan",
             "plan": "1 Month",

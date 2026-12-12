@@ -440,6 +440,13 @@
             "plan": "Trial (3 Days)",
             "approved_date": "2026-12-12",
             "expiry_date": "2026-12-15"
+        },
+        {
+            "key": "9679A55C634AC30B576CAC805205EA5042016929698F18D0B443A67DC36187DF",
+            "name": "Naim",
+            "plan": "1 Month",
+            "approved_date": "2026-12-12",
+            "expiry_date": "2027-01-11"
         }
     ],
     "expired_history": {

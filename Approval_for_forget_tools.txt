@@ -162,20 +162,6 @@
             "expiry_date": "2026-12-12"
         },
         {
-            "key": "F24441005ED3D807D9713C2A01B0D2F0FC59B59D591506D752992CE4BF7B9318",
-            "name": "ershakib",
-            "plan": "1 Month",
-            "approved_date": "2026-11-11",
-            "expiry_date": "2026-12-11"
-        },
-        {
-            "key": "A16CEF73E35029BA855FADED3981C7A279246AE1459954BC16850E885C541464",
-            "name": "sakahwat",
-            "plan": "1 Month",
-            "approved_date": "2026-11-11",
-            "expiry_date": "2026-12-11"
-        },
-        {
             "key": "E30ED570EE7A9E3DDF995454ECE205F5C0CDE28B48A5B218A8BAE11C9E19404D",
             "name": "Erfanuir Rahman Shakib",
             "plan": "1 Month",
@@ -479,6 +465,7 @@
         "2026-12-07": 6,
         "2026-12-08": 4,
         "2026-12-09": 5,
-        "2026-12-10": 3
+        "2026-12-10": 3,
+        "2026-12-11": 2
     }
 }

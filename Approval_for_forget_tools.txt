@@ -422,7 +422,7 @@
         },
         {
             "key": "B612253FF029C74A4071400C603468F6DF842EC958D4B1DCD2752CD91BFD3C28",
-            "name": "Roky chur",
+            "name": "Roky chur due",
             "plan": "1 Month",
             "approved_date": "2026-12-13",
             "expiry_date": "2027-01-12"

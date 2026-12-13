@@ -155,13 +155,6 @@
             "expiry_date": "Lifetime"
         },
         {
-            "key": "13F77EB0DA174630EE77929D898CC151F49499685307E9694E67D304C62DCC97",
-            "name": "@erfanuirrahmans",
-            "plan": "1 Month",
-            "approved_date": "2026-11-12",
-            "expiry_date": "2026-12-12"
-        },
-        {
             "key": "E30ED570EE7A9E3DDF995454ECE205F5C0CDE28B48A5B218A8BAE11C9E19404D",
             "name": "Erfanuir Rahman Shakib",
             "plan": "1 Month",
@@ -358,27 +351,6 @@
             "expiry_date": "2027-01-02"
         },
         {
-            "key": "A38333C4860CCDBD7495C251FF967E9CCF863A5C5D55C4057ACC6403381CE8D9",
-            "name": "Shezan",
-            "plan": "Custom (7 Days)",
-            "approved_date": "2026-12-05",
-            "expiry_date": "2026-12-12"
-        },
-        {
-            "key": "6D65F16866B63F0D31CC5B027F3992EF9369D92B8E7C09207FD4562C486A1137",
-            "name": "Shezan",
-            "plan": "Custom (7 Days)",
-            "approved_date": "2026-12-05",
-            "expiry_date": "2026-12-12"
-        },
-        {
-            "key": "BD0A4FEF365574462EE0C13BFB231EE6FC8170F162AEBD15DEA768280ABB9E5C",
-            "name": "Shezan",
-            "plan": "Custom (7 Days)",
-            "approved_date": "2026-12-05",
-            "expiry_date": "2026-12-12"
-        },
-        {
             "key": "92C29B61B72F12076DAFB6CEE6564389D0333293E27F12E9FFCAC1C60363FD9C",
             "name": "Ariyan",
             "plan": "Custom (15 Days)",
@@ -473,6 +445,7 @@
         "2026-12-08": 4,
         "2026-12-09": 5,
         "2026-12-10": 3,
-        "2026-12-11": 2
+        "2026-12-11": 2,
+        "2026-12-12": 4
     }
 }

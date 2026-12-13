@@ -351,7 +351,7 @@
             "expiry_date": "2027-01-02"
         },
         {
-            "key": "92C29B61B72F12076DAFB6CEE6564389D0333293E27F12E9FFCAC1C60363FD9C",
+            "key": "50CFE326983367186718830776CF3A4C253CB33AC07C3FF45E29F5559E43D625",
             "name": "Ariyan",
             "plan": "Custom (15 Days)",
             "approved_date": "2026-12-07",

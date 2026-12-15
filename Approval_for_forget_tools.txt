@@ -155,13 +155,6 @@
             "expiry_date": "Lifetime"
         },
         {
-            "key": "E30ED570EE7A9E3DDF995454ECE205F5C0CDE28B48A5B218A8BAE11C9E19404D",
-            "name": "Erfanuir Rahman Shakib",
-            "plan": "1 Month",
-            "approved_date": "2026-11-14",
-            "expiry_date": "2026-12-14"
-        },
-        {
             "key": "6A3ABD1C3C02D379AB8E8431931CB84D54FF2E5289C126C6A49B875EFD953510",
             "name": "Erfanuir Rahman Shakib2",
             "plan": "1 Month",
@@ -435,13 +428,6 @@
             "expiry_date": "2027-01-12"
         },
         {
-            "key": "101421014232742001VONNOM1SMPPu0_a142",
-            "name": "Tahsan",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-13",
-            "expiry_date": "2026-12-14"
-        },
-        {
             "key": "A16CEF73E35029BA855FADED3981C7A279246AE1459954BC16850E885C541464",
             "name": "Robiul replaced",
             "plan": "Custom (28 Days)",
@@ -502,6 +488,7 @@
         "2026-12-09": 5,
         "2026-12-10": 3,
         "2026-12-11": 2,
-        "2026-12-12": 4
+        "2026-12-12": 4,
+        "2026-12-14": 2
     }
 }

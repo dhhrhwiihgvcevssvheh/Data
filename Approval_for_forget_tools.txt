@@ -475,6 +475,13 @@
             "plan": "1 Month",
             "approved_date": "2026-12-16",
             "expiry_date": "2027-01-15"
+        },
+        {
+            "key": "CDDAE873C405140638212EC66BF0D78C786B77CC0EC2E2F185A052A0E437DEF5",
+            "name": "Aroshil",
+            "plan": "1 Month",
+            "approved_date": "2026-12-16",
+            "expiry_date": "2027-01-15"
         }
     ],
     "expired_history": {

@@ -155,13 +155,6 @@
             "expiry_date": "Lifetime"
         },
         {
-            "key": "20637A52D955BF22764C7974AA7D8AB9B621B4592E757AAC831FFF47A22CBEA0",
-            "name": "Jakir",
-            "plan": "1 Month",
-            "approved_date": "2026-11-16",
-            "expiry_date": "2026-12-16"
-        },
-        {
             "key": "414BE31E713C2D34B5FED8055F32EC6C7B9D2B71B307346BE2462FFABDC68F9D",
             "name": "Admin Hasibul",
             "plan": "Lifetime",
@@ -456,13 +449,6 @@
             "expiry_date": "2027-01-12"
         },
         {
-            "key": "7CA24FD3210160B209C3C916B2E6E11760A984FB10DD5A4CF3253A555ADE689E",
-            "name": "Amdad",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-15",
-            "expiry_date": "2026-12-16"
-        },
-        {
             "key": "D7CF4D2BB6A54732F82CA501AD629C1CC3FFE140AB720A72EFA506D9A8470860",
             "name": "Wahid vai (Silencer)",
             "plan": "1 Month",
@@ -525,6 +511,7 @@
         "2026-12-11": 2,
         "2026-12-12": 4,
         "2026-12-14": 2,
-        "2026-12-15": 2
+        "2026-12-15": 2,
+        "2026-12-16": 2
     }
 }

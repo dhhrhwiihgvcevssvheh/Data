@@ -169,13 +169,6 @@
             "expiry_date": "2026-12-27"
         },
         {
-            "key": "FD64295C475612A96DA35E92108B198DF8996C9FA76AED380E16D9223797AB61",
-            "name": "Zarif",
-            "plan": "1 Month",
-            "approved_date": "2026-11-18",
-            "expiry_date": "2026-12-18"
-        },
-        {
             "key": "7395AF34727B8A6D583A87B5768FF54FB2BD4FC57FBA06B2FF89CFCFC1783723",
             "name": "Erfanuir Rahman Shakib4",
             "plan": "1 Month",
@@ -519,6 +512,7 @@
         "2026-12-12": 4,
         "2026-12-14": 2,
         "2026-12-15": 2,
-        "2026-12-16": 2
+        "2026-12-16": 2,
+        "2026-12-18": 1
     }
 }

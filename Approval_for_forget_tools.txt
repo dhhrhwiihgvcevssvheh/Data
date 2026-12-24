@@ -503,6 +503,13 @@
             "plan": "Custom (2 Days)",
             "approved_date": "2026-12-24",
             "expiry_date": "2026-12-26"
+        },
+        {
+            "key": "C19F35030303E05ED2DA3DD1DA6242C87339BE1A54BD0E5A530BE33F4A5ECEB7",
+            "name": "@DONT_TRY_07",
+            "plan": "1 Month",
+            "approved_date": "2026-12-24",
+            "expiry_date": "2027-01-23"
         }
     ],
     "expired_history": {

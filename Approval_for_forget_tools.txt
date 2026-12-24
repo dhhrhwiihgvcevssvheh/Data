@@ -482,6 +482,13 @@
             "plan": "Custom (2 Days)",
             "approved_date": "2026-12-24",
             "expiry_date": "2026-12-26"
+        },
+        {
+            "key": "0C57DE0C517ED753CCA988CE8116282EEFB021267C8233C37C7DE4D91F8CCCD8",
+            "name": "Xanto",
+            "plan": "1 Month",
+            "approved_date": "2026-12-24",
+            "expiry_date": "2027-01-23"
         }
     ],
     "expired_history": {

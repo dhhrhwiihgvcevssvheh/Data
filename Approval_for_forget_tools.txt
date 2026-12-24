@@ -531,6 +531,13 @@
             "plan": "1 Month",
             "approved_date": "2026-12-24",
             "expiry_date": "2027-01-23"
+        },
+        {
+            "key": "2513F941E7E6866B54DC63F6F7BE3FBD8A9680978D575694399C64F88D2A8CF6",
+            "name": "Juvayer",
+            "plan": "1 Month",
+            "approved_date": "2026-12-24",
+            "expiry_date": "2027-01-23"
         }
     ],
     "expired_history": {

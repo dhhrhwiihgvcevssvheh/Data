@@ -454,6 +454,13 @@
             "plan": "1 Month",
             "approved_date": "2026-12-24",
             "expiry_date": "2027-01-23"
+        },
+        {
+            "key": "D27360C8A2AA5A4DC85D2AD6DA8F59518A0587D61A8A2B115622564FED9F6681",
+            "name": "@nishadsarkar",
+            "plan": "1 Month",
+            "approved_date": "2026-12-24",
+            "expiry_date": "2027-01-23"
         }
     ],
     "expired_history": {

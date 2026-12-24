@@ -468,6 +468,13 @@
             "plan": "Custom (6 Days)",
             "approved_date": "2026-12-24",
             "expiry_date": "2026-12-30"
+        },
+        {
+            "key": "019D9BA7BAF74315A4E4A16675069CE37A6D048BC326E487DE8C0BAA1C0BFDA3",
+            "name": "Sm khan",
+            "plan": "1 Month",
+            "approved_date": "2026-12-24",
+            "expiry_date": "2027-01-23"
         }
     ],
     "expired_history": {

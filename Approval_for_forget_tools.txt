@@ -510,6 +510,13 @@
             "plan": "1 Month",
             "approved_date": "2026-12-24",
             "expiry_date": "2027-01-23"
+        },
+        {
+            "key": "23EBC8621212C537BC54023BB437B38FDAA24292D5CAE61AF97170F96D9822DA",
+            "name": "Foreign celint",
+            "plan": "1 Month",
+            "approved_date": "2026-12-24",
+            "expiry_date": "2027-01-23"
         }
     ],
     "expired_history": {

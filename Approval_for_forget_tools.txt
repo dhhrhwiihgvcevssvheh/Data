@@ -447,6 +447,13 @@
             "plan": "Trial (3 Days)",
             "approved_date": "2026-12-24",
             "expiry_date": "2026-12-27"
+        },
+        {
+            "key": "3C1EE985045F1841DA4AAC8FA2D129A45D4F77AD24B65D014E16652A9F9E13A7",
+            "name": "Devid moni",
+            "plan": "1 Month",
+            "approved_date": "2026-12-24",
+            "expiry_date": "2027-01-23"
         }
     ],
     "expired_history": {

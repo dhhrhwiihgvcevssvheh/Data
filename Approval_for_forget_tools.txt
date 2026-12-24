@@ -440,6 +440,13 @@
             "plan": "1 Month",
             "approved_date": "2026-12-17",
             "expiry_date": "2027-01-16"
+        },
+        {
+            "key": "C6EA6FF0DB20B85CD83EBEAF63327F6D8901EB38D3B0EA779397BE0196036D9B",
+            "name": "Juvayer",
+            "plan": "Trial (3 Days)",
+            "approved_date": "2026-12-24",
+            "expiry_date": "2026-12-27"
         }
     ],
     "expired_history": {

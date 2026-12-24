@@ -176,20 +176,6 @@
             "expiry_date": "Lifetime"
         },
         {
-            "key": "D27360C8A2AA5A4DC85D2AD6DA8F59518A0587D61A8A2B115622564FED9F6681",
-            "name": "Nisad",
-            "plan": "1 Month",
-            "approved_date": "2026-11-22",
-            "expiry_date": "2026-12-22"
-        },
-        {
-            "key": "8B8BBB89DB454ED2594E68F649050B2346CADFABF4E2B336095084DA950D0D64",
-            "name": "Rifat raisul",
-            "plan": "1 Month",
-            "approved_date": "2026-11-22",
-            "expiry_date": "2026-12-22"
-        },
-        {
             "key": "2D860B7E346F07FC9354BCB31937058A45AEE672B4575A550F45FA8211F91D3D",
             "name": "Bappy",
             "plan": "1 Month",
@@ -293,13 +279,6 @@
             "plan": "1 Month",
             "approved_date": "2026-12-03",
             "expiry_date": "2027-01-02"
-        },
-        {
-            "key": "50CFE326983367186718830776CF3A4C253CB33AC07C3FF45E29F5559E43D625",
-            "name": "Ariyan",
-            "plan": "Custom (15 Days)",
-            "approved_date": "2026-12-07",
-            "expiry_date": "2026-12-22"
         },
         {
             "key": "D12848CF03210028AA583347A1F69730E0B5486250096114B6A8EFFE90554A5F",
@@ -495,6 +474,7 @@
         "2026-12-18": 1,
         "2026-12-19": 1,
         "2026-12-20": 2,
-        "2026-12-21": 1
+        "2026-12-21": 1,
+        "2026-12-22": 3
     }
 }

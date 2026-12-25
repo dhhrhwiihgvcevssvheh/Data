@@ -601,6 +601,13 @@
             "plan": "Custom (1 Days)",
             "approved_date": "2026-12-25",
             "expiry_date": "2026-12-26"
+        },
+        {
+            "key": "CD2E1403785AF7CC7FCB2E986D713D38EC0F21C4923F6EFF6A1C7DEEE957E39B",
+            "name": "Rahat",
+            "plan": "Custom (1 Days)",
+            "approved_date": "2026-12-25",
+            "expiry_date": "2026-12-26"
         }
     ],
     "expired_history": {

@@ -559,6 +559,13 @@
             "plan": "1 Month",
             "approved_date": "2026-12-25",
             "expiry_date": "2027-01-24"
+        },
+        {
+            "key": "3B9F463C09C484788F7535C612BC496B281F0DAC92EAC22D6EB73FEE7783C362",
+            "name": "Kakasi",
+            "plan": "Custom (1 Days)",
+            "approved_date": "2026-12-25",
+            "expiry_date": "2026-12-26"
         }
     ],
     "expired_history": {

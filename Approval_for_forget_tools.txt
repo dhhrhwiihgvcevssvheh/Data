@@ -587,6 +587,13 @@
             "plan": "Custom (1 Days)",
             "approved_date": "2026-12-25",
             "expiry_date": "2026-12-26"
+        },
+        {
+            "key": "4FF93DEF3EA4664BE8075D59682A9EEC172E896F7F99B6AFAB559A637F16B34A",
+            "name": "Zarif",
+            "plan": "Custom (1 Days)",
+            "approved_date": "2026-12-25",
+            "expiry_date": "2026-12-26"
         }
     ],
     "expired_history": {

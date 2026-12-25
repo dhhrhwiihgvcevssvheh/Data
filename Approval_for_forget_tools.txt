@@ -650,6 +650,13 @@
             "plan": "Custom (1 Days)",
             "approved_date": "2026-12-25",
             "expiry_date": "2026-12-26"
+        },
+        {
+            "key": "02758DEAC023B8BE2B144F86EFB10E154C95F19253EA02FB740E9EDF1AFD20DA",
+            "name": "Tale",
+            "plan": "Custom (1 Days)",
+            "approved_date": "2026-12-25",
+            "expiry_date": "2026-12-26"
         }
     ],
     "expired_history": {

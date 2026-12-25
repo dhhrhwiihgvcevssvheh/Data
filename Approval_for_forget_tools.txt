@@ -538,6 +538,13 @@
             "plan": "Custom (1 Days)",
             "approved_date": "2026-12-25",
             "expiry_date": "2026-12-26"
+        },
+        {
+            "key": "2745EC577733243172F423E304C011BB17418290948828C7B82A8F9DADAC06E6",
+            "name": "Maruf trial",
+            "plan": "Custom (2 Days)",
+            "approved_date": "2026-12-25",
+            "expiry_date": "2026-12-27"
         }
     ],
     "expired_history": {

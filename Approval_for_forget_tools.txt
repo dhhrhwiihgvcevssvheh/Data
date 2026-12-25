@@ -622,6 +622,13 @@
             "plan": "Custom (1 Days)",
             "approved_date": "2026-12-25",
             "expiry_date": "2026-12-26"
+        },
+        {
+            "key": "6EBF06BA047844FB8EE2A74E6C79799A762DA93FE0817B98757F8E2AB820936E",
+            "name": "Forever",
+            "plan": "Custom (1 Days)",
+            "approved_date": "2026-12-25",
+            "expiry_date": "2026-12-26"
         }
     ],
     "expired_history": {

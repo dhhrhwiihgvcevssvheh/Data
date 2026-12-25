@@ -176,27 +176,6 @@
             "expiry_date": "Lifetime"
         },
         {
-            "key": "2D860B7E346F07FC9354BCB31937058A45AEE672B4575A550F45FA8211F91D3D",
-            "name": "Bappy",
-            "plan": "1 Month",
-            "approved_date": "2026-11-24",
-            "expiry_date": "2026-12-24"
-        },
-        {
-            "key": "D9A520A450E1DABE0078F25402832150EE9A775BD98DD5D346EBAD690E9D9DD1",
-            "name": "Edo__",
-            "plan": "1 Month",
-            "approved_date": "2026-11-24",
-            "expiry_date": "2026-12-24"
-        },
-        {
-            "key": "02537C357C7C802585BDD084C03DB691AA0C697715A666C12A6D9315D87CD115",
-            "name": "Mehedi",
-            "plan": "1 Month",
-            "approved_date": "2026-11-24",
-            "expiry_date": "2026-12-24"
-        },
-        {
             "key": "51C2A6C3EA0FB92DEED79CBFE380347E75EED418B100E3107F21C24B49C37D51",
             "name": "Mahfuzer Rahman",
             "plan": "1 Month",
@@ -573,6 +552,7 @@
         "2026-12-19": 1,
         "2026-12-20": 2,
         "2026-12-21": 1,
-        "2026-12-22": 3
+        "2026-12-22": 3,
+        "2026-12-24": 3
     }
 }

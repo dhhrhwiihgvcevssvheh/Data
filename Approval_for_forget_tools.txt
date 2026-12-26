@@ -678,6 +678,13 @@
             "plan": "Custom (1 Days)",
             "approved_date": "2026-12-26",
             "expiry_date": "2026-12-27"
+        },
+        {
+            "key": "25A127A4FB70BFBDB1778D9B7DDEE1AAB46383DA14A22E829B074D68DC81D9FF",
+            "name": "Bisal",
+            "plan": "1 Month",
+            "approved_date": "2026-12-26",
+            "expiry_date": "2027-01-25"
         }
     ],
     "expired_history": {

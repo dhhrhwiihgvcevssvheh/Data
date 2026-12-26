@@ -727,6 +727,13 @@
             "plan": "Custom (1 Days)",
             "approved_date": "2026-12-26",
             "expiry_date": "2026-12-27"
+        },
+        {
+            "key": "E6F5C0606B32C1600D7F91AB23EBBDBC1CDA69F46804AF3CD8E2DE5E0319F2D4",
+            "name": "Logan",
+            "plan": "Custom (1 Days)",
+            "approved_date": "2026-12-26",
+            "expiry_date": "2026-12-27"
         }
     ],
     "expired_history": {

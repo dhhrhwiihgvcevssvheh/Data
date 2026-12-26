@@ -706,6 +706,13 @@
             "plan": "1 Month",
             "approved_date": "2026-12-26",
             "expiry_date": "2027-01-25"
+        },
+        {
+            "key": "EB6A6B33977D177EE3FFA1F65F6B884C00564CCE43239E07411B3CD3653F1E0B",
+            "name": "Rabbi",
+            "plan": "Custom (1 Days)",
+            "approved_date": "2026-12-26",
+            "expiry_date": "2026-12-27"
         }
     ],
     "expired_history": {

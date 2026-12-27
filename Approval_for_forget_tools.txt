@@ -650,6 +650,13 @@
             "plan": "Trial (3 Days)",
             "approved_date": "2026-12-27",
             "expiry_date": "2026-12-30"
+        },
+        {
+            "key": "1DE63E07D9AB5F41502FD44D29A4107FD4632CEF81637E0CD87AF8200BF13F94",
+            "name": "Ishan",
+            "plan": "1 Month",
+            "approved_date": "2026-12-27",
+            "expiry_date": "2027-01-26"
         }
     ],
     "expired_history": {

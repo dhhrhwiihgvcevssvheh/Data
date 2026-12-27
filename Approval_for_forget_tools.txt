@@ -671,6 +671,13 @@
             "plan": "Trial (3 Days)",
             "approved_date": "2026-12-27",
             "expiry_date": "2026-12-30"
+        },
+        {
+            "key": "1BE6AF76221A41EF30BB89FB39A3696966A30462C025FA47D4106CE9F23E165B",
+            "name": "M. NAFIS",
+            "plan": "1 Month",
+            "approved_date": "2026-12-27",
+            "expiry_date": "2027-01-26"
         }
     ],
     "expired_history": {

@@ -685,6 +685,13 @@
             "plan": "Custom (1 Days)",
             "approved_date": "2026-12-27",
             "expiry_date": "2026-12-28"
+        },
+        {
+            "key": "2045FBACD1271149BC02B1CAECA0625A3295691FC51898F51B9F1986051D0A23",
+            "name": "Trial",
+            "plan": "Trial (3 Days)",
+            "approved_date": "2026-12-27",
+            "expiry_date": "2026-12-30"
         }
     ],
     "expired_history": {

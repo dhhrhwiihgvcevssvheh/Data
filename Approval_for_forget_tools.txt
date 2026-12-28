@@ -594,6 +594,13 @@
             "plan": "1 Month",
             "approved_date": "2026-12-28",
             "expiry_date": "2027-01-27"
+        },
+        {
+            "key": "FAD1015055C2C7E53AE6F2663C8A8EAC5FCC17E1D85791A7E4EE2FE664F15DCA",
+            "name": "Brug",
+            "plan": "Custom (1 Days)",
+            "approved_date": "2026-12-28",
+            "expiry_date": "2026-12-29"
         }
     ],
     "expired_history": {

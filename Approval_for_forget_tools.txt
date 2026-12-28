@@ -622,6 +622,13 @@
             "plan": "Custom (1 Days)",
             "approved_date": "2026-12-28",
             "expiry_date": "2026-12-29"
+        },
+        {
+            "key": "EAD6022AD7D9DD90E0302584CE487F151E23598F7637C829932423DB6257BFEB",
+            "name": "Rakib",
+            "plan": "1 Month",
+            "approved_date": "2026-12-28",
+            "expiry_date": "2027-01-27"
         }
     ],
     "expired_history": {

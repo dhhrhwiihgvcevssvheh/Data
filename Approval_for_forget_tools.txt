@@ -580,6 +580,13 @@
             "plan": "Custom (1 Days)",
             "approved_date": "2026-12-28",
             "expiry_date": "2026-12-29"
+        },
+        {
+            "key": "108E7197EC8F438B83A580980815498092DBF7BB1AE7B33380C2EFAED5111FBC",
+            "name": "Jubayer",
+            "plan": "1 Month",
+            "approved_date": "2026-12-28",
+            "expiry_date": "2027-01-27"
         }
     ],
     "expired_history": {

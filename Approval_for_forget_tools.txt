@@ -162,13 +162,6 @@
             "expiry_date": "Lifetime"
         },
         {
-            "key": "5660C7E8AA7C5A3D9E02433965D73EB5D2F42B905AC1EA22F4AD059C004AD9B1",
-            "name": "abir developar",
-            "plan": "Custom (40 Days)",
-            "approved_date": "2026-11-17",
-            "expiry_date": "2026-12-27"
-        },
-        {
             "key": "4EBFF0FD2E32E5AE8E2ED33899095D2399DF471992510AC1EC3F7B3FCD95A043",
             "name": "Heron phone",
             "plan": "Lifetime",
@@ -414,13 +407,6 @@
             "expiry_date": "2027-01-16"
         },
         {
-            "key": "C6EA6FF0DB20B85CD83EBEAF63327F6D8901EB38D3B0EA779397BE0196036D9B",
-            "name": "Juvayer",
-            "plan": "Trial (3 Days)",
-            "approved_date": "2026-12-24",
-            "expiry_date": "2026-12-27"
-        },
-        {
             "key": "3C1EE985045F1841DA4AAC8FA2D129A45D4F77AD24B65D014E16652A9F9E13A7",
             "name": "Devid moni",
             "plan": "1 Month",
@@ -505,13 +491,6 @@
             "expiry_date": "2027-01-24"
         },
         {
-            "key": "2745EC577733243172F423E304C011BB17418290948828C7B82A8F9DADAC06E6",
-            "name": "Maruf trial",
-            "plan": "Custom (2 Days)",
-            "approved_date": "2026-12-25",
-            "expiry_date": "2026-12-27"
-        },
-        {
             "key": "FBCD304138468F556C9A84C750CBE7929F2B7CFD6BEB015FA77EBC8C91B0DF2C",
             "name": "Heron",
             "plan": "1 Month",
@@ -526,41 +505,6 @@
             "expiry_date": "2027-01-24"
         },
         {
-            "key": "A4F0E51F78484EBAC877C540275EE464A993E4B551B5FA2302069096DAEC6630",
-            "name": "Eftu",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-26",
-            "expiry_date": "2026-12-27"
-        },
-        {
-            "key": "0AD8AB1661D8F314AB2D1F56BBD434A8D8BA07353F991E538FE28548D55ED89A",
-            "name": "Arafat",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-26",
-            "expiry_date": "2026-12-27"
-        },
-        {
-            "key": "B7CCF3FA39840802C5F07F2EDC2A45E2784D5535E2330A642A3B7636F2B2E570",
-            "name": "Nayan",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-26",
-            "expiry_date": "2026-12-27"
-        },
-        {
-            "key": "05D2DE7D1C1F2E57D3B52DA95925E6F113F0E657504D2B17D92625F0EA271FA8",
-            "name": "Ismam",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-26",
-            "expiry_date": "2026-12-27"
-        },
-        {
-            "key": "1280169006EAF672191A177999E8BA3BD608CE7EB94EB014FABF8724A561D7AD",
-            "name": "Zerox",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-26",
-            "expiry_date": "2026-12-27"
-        },
-        {
             "key": "25A127A4FB70BFBDB1778D9B7DDEE1AAB46383DA14A22E829B074D68DC81D9FF",
             "name": "Bisal",
             "plan": "1 Month",
@@ -568,67 +512,11 @@
             "expiry_date": "2027-01-25"
         },
         {
-            "key": "4EFE922BAC4CBFF95F108397A8E85086AD9986F7DD948F8D97D686AD1D3DDFFF",
-            "name": "Saiful",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-26",
-            "expiry_date": "2026-12-27"
-        },
-        {
-            "key": "659A3A6A08F38D210FA98AD4A358F9AD4D090BA0D96E36B0DBDF56C72728DCDE",
-            "name": "\ud83d\ude42",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-26",
-            "expiry_date": "2026-12-27"
-        },
-        {
             "key": "08790C9369FB105FE2ECE5099C48C5523E9B90482FB083134615400922E3938A",
             "name": "Rakib (fahim vhai er luk)",
             "plan": "1 Month",
             "approved_date": "2026-12-26",
             "expiry_date": "2027-01-25"
-        },
-        {
-            "key": "EB6A6B33977D177EE3FFA1F65F6B884C00564CCE43239E07411B3CD3653F1E0B",
-            "name": "Rabbi",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-26",
-            "expiry_date": "2026-12-27"
-        },
-        {
-            "key": "DAFA4510486AE89BB31E255AC84ACCD3A0C80DD2A5B59CE90B92D21A27B6682E",
-            "name": "Nayem",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-26",
-            "expiry_date": "2026-12-27"
-        },
-        {
-            "key": "6A83C21373DCEC56BE348F522F8776E7168633DD9CAF4AADC5D1931F2DE9E3FD",
-            "name": "Mehedi",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-26",
-            "expiry_date": "2026-12-27"
-        },
-        {
-            "key": "E6F5C0606B32C1600D7F91AB23EBBDBC1CDA69F46804AF3CD8E2DE5E0319F2D4",
-            "name": "Logan",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-26",
-            "expiry_date": "2026-12-27"
-        },
-        {
-            "key": "5012A7D0315E0F239163D312A40CFB9541898646434492439DA35952A83CB0B2",
-            "name": "Masud",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-26",
-            "expiry_date": "2026-12-27"
-        },
-        {
-            "key": "A4DEE88489606528A8D2E63EE2E6D3E6F19B74FF130602BCE6F4493D47F62E6E",
-            "name": "Shohan",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-26",
-            "expiry_date": "2026-12-27"
         },
         {
             "key": "E28840BD5C497334C81AA9AE29810559E7C006EA0E7DE81EE171EE2F10DE3968",
@@ -730,6 +618,7 @@
         "2026-12-22": 3,
         "2026-12-24": 3,
         "2026-12-25": 2,
-        "2026-12-26": 17
+        "2026-12-26": 17,
+        "2026-12-27": 16
     }
 }

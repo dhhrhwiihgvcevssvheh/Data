@@ -561,13 +561,6 @@
             "expiry_date": "2026-12-30"
         },
         {
-            "key": "DDC2580E3EDA517B6454B48518CA59953AAF62037FD39C5EFA5BC22B45F93354",
-            "name": "Trial",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-28",
-            "expiry_date": "2026-12-29"
-        },
-        {
             "key": "108E7197EC8F438B83A580980815498092DBF7BB1AE7B33380C2EFAED5111FBC",
             "name": "Jubayer",
             "plan": "1 Month",
@@ -582,13 +575,6 @@
             "expiry_date": "2027-01-27"
         },
         {
-            "key": "FAD1015055C2C7E53AE6F2663C8A8EAC5FCC17E1D85791A7E4EE2FE664F15DCA",
-            "name": "Brug",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-28",
-            "expiry_date": "2026-12-29"
-        },
-        {
             "key": "60466168A3BBBF738372B4A9FC03E6369669BA7296513E955D391A73C9C79629",
             "name": "Shoyeb1",
             "plan": "1 Month",
@@ -601,13 +587,6 @@
             "plan": "1 Month",
             "approved_date": "2026-12-28",
             "expiry_date": "2027-01-27"
-        },
-        {
-            "key": "A4F0E51F78484EBAC877C540275EE464A993E4B551B5FA2302069096DAEC6630",
-            "name": "Eftu",
-            "plan": "Custom (1 Days)",
-            "approved_date": "2026-12-28",
-            "expiry_date": "2026-12-29"
         },
         {
             "key": "EAD6022AD7D9DD90E0302584CE487F151E23598F7637C829932423DB6257BFEB",
@@ -655,6 +634,7 @@
         "2026-12-25": 2,
         "2026-12-26": 17,
         "2026-12-27": 16,
-        "2026-12-28": 2
+        "2026-12-28": 2,
+        "2026-12-29": 3
     }
 }

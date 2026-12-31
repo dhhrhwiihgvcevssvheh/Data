@@ -169,27 +169,6 @@
             "expiry_date": "Lifetime"
         },
         {
-            "key": "41332AE2D798A960730CF613CD54C6998C27F999EFEB08C65DAEC44CA33D024E",
-            "name": "Asif",
-            "plan": "1 Month",
-            "approved_date": "2026-11-30",
-            "expiry_date": "2026-12-30"
-        },
-        {
-            "key": "13BA6D2A4271EF127125D365F8051E38146CE0A85D39E6B5CF28E3F2380B3AB7",
-            "name": "Noyon",
-            "plan": "1 Month",
-            "approved_date": "2026-11-30",
-            "expiry_date": "2026-12-30"
-        },
-        {
-            "key": "8BF1560F7B73D1E8AC543FBD670838DC61D1A87C4F2735ED577A945ECC283DE0",
-            "name": "Juel",
-            "plan": "1 Month",
-            "approved_date": "2026-11-30",
-            "expiry_date": "2026-12-30"
-        },
-        {
             "key": "861D6E9610B3975EB9861183AC97E814A977655338EB7C1A629E241514B7F70F",
             "name": "heron",
             "plan": "Lifetime",
@@ -286,13 +265,6 @@
             "plan": "1 Month",
             "approved_date": "2026-12-10",
             "expiry_date": "2027-01-09"
-        },
-        {
-            "key": "3249BA60CC384A9E4D564690AC164EDE5EAF019E6F32B3E298FF7F2BF3874C64",
-            "name": "Mithun replaced",
-            "plan": "Custom (20 Days)",
-            "approved_date": "2026-12-10",
-            "expiry_date": "2026-12-30"
         },
         {
             "key": "9679A55C634AC30B576CAC805205EA5042016929698F18D0B443A67DC36187DF",
@@ -421,13 +393,6 @@
             "expiry_date": "2027-01-23"
         },
         {
-            "key": "061FD8448F18803D58F957AFCFBBDDCAEDEDD2B59EA74C985E57E2F219FA5B83",
-            "name": "Abu shayam",
-            "plan": "Custom (6 Days)",
-            "approved_date": "2026-12-24",
-            "expiry_date": "2026-12-30"
-        },
-        {
             "key": "019D9BA7BAF74315A4E4A16675069CE37A6D048BC326E487DE8C0BAA1C0BFDA3",
             "name": "Sm khan",
             "plan": "1 Month",
@@ -519,20 +484,6 @@
             "expiry_date": "2027-01-25"
         },
         {
-            "key": "4515FF8468B13DA39731ADF793951BB76FE1685DCE6D9CCDD3F4BD6ED0021E4A",
-            "name": "Maruf",
-            "plan": "Trial (3 Days)",
-            "approved_date": "2026-12-27",
-            "expiry_date": "2026-12-30"
-        },
-        {
-            "key": "A7FC9A1861FB7F98834E9998D41AFC76FAE8C65488B5C15A13FFCE23F5186A9C",
-            "name": "Maruf",
-            "plan": "Trial (3 Days)",
-            "approved_date": "2026-12-27",
-            "expiry_date": "2026-12-30"
-        },
-        {
             "key": "1DE63E07D9AB5F41502FD44D29A4107FD4632CEF81637E0CD87AF8200BF13F94",
             "name": "Ishan",
             "plan": "1 Month",
@@ -545,20 +496,6 @@
             "plan": "1 Month",
             "approved_date": "2026-12-27",
             "expiry_date": "2027-01-26"
-        },
-        {
-            "key": "5B684E4A4737A3661D6DB353925BC2002CA66DFC37A5D17EEF774D06FFDFE9C6",
-            "name": "Trial maruf",
-            "plan": "Trial (3 Days)",
-            "approved_date": "2026-12-27",
-            "expiry_date": "2026-12-30"
-        },
-        {
-            "key": "2045FBACD1271149BC02B1CAECA0625A3295691FC51898F51B9F1986051D0A23",
-            "name": "Trial",
-            "plan": "Trial (3 Days)",
-            "approved_date": "2026-12-27",
-            "expiry_date": "2026-12-30"
         },
         {
             "key": "108E7197EC8F438B83A580980815498092DBF7BB1AE7B33380C2EFAED5111FBC",
@@ -642,6 +579,7 @@
         "2026-12-26": 17,
         "2026-12-27": 16,
         "2026-12-28": 2,
-        "2026-12-29": 3
+        "2026-12-29": 3,
+        "2026-12-30": 9
     }
 }

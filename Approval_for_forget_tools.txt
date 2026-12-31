@@ -552,6 +552,13 @@
             "plan": "Custom (1 Days)",
             "approved_date": "2026-12-31",
             "expiry_date": "2027-01-01"
+        },
+        {
+            "key": "8EB0BB64C38280C0D8C3549E85FBD6B9B5205133C7079B11E210B19E6AFC45E8",
+            "name": "Leave Forever",
+            "plan": "1 Month",
+            "approved_date": "2026-12-31",
+            "expiry_date": "2027-01-30"
         }
     ],
     "expired_history": {
